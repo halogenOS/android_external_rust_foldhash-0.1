@@ -1,0 +1,9 @@
+{
+  "features": [],
+  "min_sdk_version": "29",
+  "run_cargo": false,
+  "module_name_overrides": {
+    "external_rust_crates_foldhash_license": "external_rust_crates_foldhash-0.1_license",
+    "libfoldhash": "libfoldhash_0_1"
+  }
+}
